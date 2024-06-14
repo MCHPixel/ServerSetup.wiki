@@ -1,6 +1,4 @@
-## Explaination
-* Ok so first off all im gonna explain on the start is which software to use and how they will affect in different cases!
-
+## Info
 Here are all Software types and thier pros an cons:
 
 # 1. Spigot
